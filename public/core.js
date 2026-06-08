@@ -245,35 +245,57 @@
     if (!el) { el = document.createElement('link'); el.setAttribute('rel', rel); document.head.appendChild(el); }
     el.setAttribute('href', href);
   }
-  function applyHead(state) {
+  // Pure: compute every SEO value (with fallbacks) from state. Shared by the
+  // runtime applyHead AND the build-time seoTags, so they can never diverge.
+  function seoValues(state) {
     const c = kvObj(state, 'config');
-    document.title = c.meta_title || c.coach_name || 'Coach';
-    setMeta('name', 'description', c.meta_description);
-    setMeta('name', 'keywords', c.meta_keywords);
-    setMeta('name', 'robots', c.robots || 'index, follow');
-    setMeta('name', 'theme-color', c.theme_color || c.primary_color);
-    setLink('canonical', c.site_domain || '/');
-    if (c.favicon) setLink('icon', c.favicon); else setLink('icon', '');
-
-    // Open Graph
-    setMeta('property', 'og:type', c.og_type || 'website');
-    setMeta('property', 'og:title', c.og_title || c.meta_title || c.coach_name);
-    setMeta('property', 'og:description', c.og_description || c.meta_description);
-    setMeta('property', 'og:image', c.og_image);
-    setMeta('property', 'og:image:alt', c.og_image_alt || suggestAlt(state, 'og'));
-    setMeta('property', 'og:url', c.site_domain);
-    setMeta('property', 'og:site_name', c.og_site_name || c.coach_name);
-
-    // Twitter
-    setMeta('name', 'twitter:card', c.twitter_card || 'summary_large_image');
-    setMeta('name', 'twitter:title', c.meta_title || c.coach_name);
-    setMeta('name', 'twitter:description', c.meta_description);
-    setMeta('name', 'twitter:image', c.twitter_image || c.og_image);
-    setMeta('name', 'twitter:site', c.twitter_site);
-
-    buildJsonLd(state, c);
+    const title = c.meta_title || c.coach_name || 'Coach';
+    const metas = [
+      ['name', 'description', c.meta_description],
+      ['name', 'keywords', c.meta_keywords],
+      ['name', 'robots', c.robots || 'index, follow'],
+      ['name', 'theme-color', c.theme_color || c.primary_color],
+      ['property', 'og:type', c.og_type || 'website'],
+      ['property', 'og:title', c.og_title || c.meta_title || c.coach_name],
+      ['property', 'og:description', c.og_description || c.meta_description],
+      ['property', 'og:image', c.og_image],
+      ['property', 'og:image:alt', c.og_image_alt || suggestAlt(state, 'og')],
+      ['property', 'og:url', c.site_domain],
+      ['property', 'og:site_name', c.og_site_name || c.coach_name],
+      ['name', 'twitter:card', c.twitter_card || 'summary_large_image'],
+      ['name', 'twitter:title', c.meta_title || c.coach_name],
+      ['name', 'twitter:description', c.meta_description],
+      ['name', 'twitter:image', c.twitter_image || c.og_image],
+      ['name', 'twitter:site', c.twitter_site]
+    ];
+    return { c: c, title: title, metas: metas, canonical: c.site_domain || '/', favicon: c.favicon || '', jsonld: jsonLdString(state, c) };
   }
-  function buildJsonLd(state, c) {
+
+  // Runtime: write the SEO values into the live document <head>.
+  function applyHead(state) {
+    const v = seoValues(state);
+    document.title = v.title;
+    v.metas.forEach((m) => setMeta(m[0], m[1], m[2]));
+    setLink('canonical', v.canonical);
+    setLink('icon', v.favicon);
+    buildJsonLd(state, v.c);
+  }
+
+  // Build-time: render a STATIC <head> SEO block as an HTML string. This is what
+  // makes link previews / search crawlers (which don't run JS) see real tags.
+  // build.js injects this into index.html between the SEO markers.
+  function seoTags(state) {
+    const v = seoValues(state);
+    let out = '<title>' + esc(v.title) + '</title>\n';
+    v.metas.forEach((m) => { if (m[2]) out += '<meta ' + m[0] + '="' + m[1] + '" content="' + esc(m[2]) + '">\n'; });
+    out += '<link rel="canonical" href="' + esc(v.canonical) + '">\n';
+    if (v.favicon) out += '<link rel="icon" href="' + esc(v.favicon) + '">\n';
+    out += '<script id="jsonld" type="application/ld+json">' + v.jsonld.replace(/</g, '\\u003c') + '</' + 'script>';
+    return out;
+  }
+
+  // Pure: the JSON-LD @graph as a string.
+  function jsonLdString(state, c) {
     c = c || kvObj(state, 'config');
     const faq = rowsOf(state, 'faq'), services = rowsOf(state, 'services'), tst = rowsOf(state, 'testimonials');
     const sameAs = [c.linkedin, c.twitter, c.instagram, c.facebook].filter(Boolean);
@@ -296,9 +318,13 @@
         'aggregateRating': { '@type': 'AggregateRating', 'ratingValue': String(avg), 'reviewCount': String(tst.length) },
         'review': tst.map((t) => ({ '@type': 'Review', 'author': { '@type': 'Person', 'name': t.client_name }, 'reviewRating': { '@type': 'Rating', 'ratingValue': String(t.rating || 5) }, 'reviewBody': t.testimonial })) });
     }
+    return JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, (k, val) => val === undefined ? undefined : val);
+  }
+  // Runtime: set the live #jsonld <script> from jsonLdString.
+  function buildJsonLd(state, c) {
     let el = document.getElementById('jsonld');
     if (!el) { el = document.createElement('script'); el.id = 'jsonld'; el.type = 'application/ld+json'; document.head.appendChild(el); }
-    el.textContent = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }, (k, v) => v === undefined ? undefined : v);
+    el.textContent = jsonLdString(state, c);
   }
   function avgRating(tst) {
     const nums = tst.map((t) => Number(t.rating || 5)).filter((n) => !isNaN(n));
@@ -1330,7 +1356,7 @@ footer{background:var(--bg-dark);color:#cbd5e1;padding:60px 0 28px}
    * 16. EXPORT
    * ========================================================================= */
   global.Core = {
-    parseTSV, serializeTSV, render, applyHead, ensureSchema, selfTest,
+    parseTSV, serializeTSV, render, applyHead, seoTags, seoValues, ensureSchema, selfTest,
     // utilities the editor reuses:
     kvObj, kvVal, kvIdx, rowsOf, getSheet, getCell, setCell, suggestAlt,
     esc, list, bool, money, uimg, fmtDate, deepEqual,
