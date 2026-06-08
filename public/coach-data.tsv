@@ -1,0 +1,161 @@
+#config
+key	value
+coach_name	Rio Frances Janoras
+coach_title	Licensed Speech-Language Pathologist
+coach_type	therapist
+logo_text	Rio Frances · SLP
+currency	PHP
+primary_color	#2A9D8F
+secondary_color	#264653
+accent_color	#E76F51
+text_dark	#2B2D31
+bg_light	#F4FAF8
+font_heading	Lora
+font_body	Inter
+site_domain	https://riofrancesslp.example.com
+email	hello@riofrancesslp.example.com
+phone	+63 917 555 0294
+location	Parañaque · Alabang · Cavite
+calcom_link	rio/free-consult
+cta_primary_text	Book a consultation
+linkedin	https://linkedin.com/in/riofrancesjanoras
+twitter
+instagram	https://instagram.com/riofrances.slp
+facebook	https://facebook.com/riofrances.slp
+meta_title	Licensed Speech-Language Pathologist | Rio Frances Janoras
+meta_description	Speech therapy for children ages 3–12 and adults recovering from stroke across Parañaque, Alabang, and Cavite. Thorough evaluation, honest diagnosis, and a personalized treatment plan from a licensed SLP.
+meta_keywords	speech therapy, speech-language pathologist, pediatric speech therapy, stroke speech recovery, special needs, Parañaque, Alabang, Cavite
+og_image	https://placehold.co/1200x630/2A9D8F/ffffff?text=Rio+Frances+SLP
+show_testimonials	true
+show_pricing	true
+show_faq	true
+show_blog	true
+footer_tagline	Honest evaluation, an individualized plan, and the dedication to see it through.
+robots	index, follow
+og_type	website
+twitter_card	summary_large_image
+schema_type	Person
+aggregate_rating	5
+favicon
+theme_color	#2A9D8F
+og_site_name	Rio Frances, SLP
+og_image_alt	Rio Frances, speech-language pathologist, working with a child
+twitter_site
+twitter_image
+schema_logo
+schema_telephone	+639175550294
+schema_address	Parañaque, Metro Manila
+og_title
+og_description
+logo_svg
+
+#nav
+label	anchor
+About	#about
+Services	#services
+Rates	#pricing
+Parents	#testimonials
+Resources	#blog
+FAQ	#faq
+
+#meta
+key	value
+services_eyebrow	How I help
+services_heading	From assessment to a personalized treatment plan
+services_intro	Every client starts with a thorough assessment, then a personalized plan built around real, reachable goals.
+testimonials_eyebrow	From our families
+testimonials_heading	Families who've seen the progress
+testimonials_intro	Words from families across Parañaque, Alabang, and Cavite.
+pricing_eyebrow	Rates
+pricing_heading	Clear, honest rates
+pricing_intro	Transparent pricing for evaluation and ongoing therapy.
+faq_eyebrow	Good to know
+faq_heading	Questions families ask
+faq_intro	Everything you need before booking an evaluation.
+blog_eyebrow	Resources
+blog_heading	Tips from the therapy room
+blog_intro	Practical guidance on speech, language, and communication.
+footer_explore_heading	Explore
+footer_contact_heading	Contact
+footer_getstarted_heading	Get started
+pricing_popular_label	Most chosen
+blog_readmore_text	Read more
+blog_back_text	Back
+loading_text	Loading…
+
+#hero
+key	value
+badge	Licensed SLP · 5 years experience
+headline	Personalized speech therapy with *clear goals* and *measurable progress*
+subheadline	Licensed speech-language pathology for children ages 3–12 and adults recovering from stroke. Thorough evaluation, an honest diagnosis, and a personalized plan — delivered with patience and dedication.
+cta_text	Book a consultation
+cta_secondary_text	See how it works
+cta_secondary_url	#services
+image	https://lh3.googleusercontent.com/rd-d/ALs6j_H2Wu0rd8IIQiavDGVnaim4wjUsjmp_Yb9zsgVeA2LBclX5xIbAzxWlE9XY-ZGXZ9mkyBwBCatcRCtASR3u9eor4_uZ4-_CEcGflipPcJh2exr_AWdFvxO_jTYpTcAJwc_X80rJrrN0DNPDr7i2m3ZC0OXWCeQ1izfiFiF63Gniqrj927HetOZStWryNpIxoRyrVuVV7kOwRXqk3xf6uhAlpqdXFywV1LoIebPuEtFpCW-yKNA63XuHmCRq3PkZ454uA1QEbWZDF9cZ_3KUBIAJG-lsYpOaNOPLdzSBieSL0K9AGhGMQ2nWXIMZJ0wnnl_PDN9GVoKPjVemut-uDx7HD1mYz7XweFiTm4ic0bJ15-Gjhg7RWeewRBkk_3XX0y7N3t-tZU9RfvMjqNWawKAtj7T2FohMb3vBPG7grAaQo_5FmR_OuZlxniwXmeX_VXSsgx5Cat5YwwxIlPc120g6Gm0JeXXJNAsh3bxvi9GM4I_uM1kViUaT15t9TBAijRxvIbghjGRtg4x5s6Un-mzpLxZdp1BSH34oqhG75mMH1S9LO2HdJNHZ0je2I-TVyVBWAN14B6hM3V2NxGL91E4q79IxbMEmWcFH8WfD-28QqXhg5VShGMv-KSGfXJOgm0RKTP2YYtlCWoAbNjvDc83Rh_p06b4LgJEp7GCMwI51ComwhyLQpl5H3_K_R85bzr2y-czvH6t2DdNGnPU8nBGvLbolybXzY1-2zNPBSxiRewYYMVl6rqd9739lIJabXcyIHZqPSIjTPkNsSL1hRdOcQJ2sER7zQ4vFat9o6vZWM5iEK_DiLYm1BD7LxwUSJ1Pn5xmukPfmnp2ClUPyBCla7STkQaHuw0I2_LO8Lh8RTbwX7A8zT1h7nyFC67Tprqv0PZtO0C5aI5sTff6vZdDXPhZHgOZPNwpMUwzgXf_PHcKmHXlO-9gSgIdxuAOHY13-FjToiekeozNdbCcZMuVu9gIdIeM6dw1xThk5x_CNKK6GfyeVfK347GDtGq_zYV_fpGClX6sBtDlBP4j79Wno7_hjbNAk2tUO0Qhh-WDSON1BN3D67lYCkIVjWXsqtSlQaik0VDAp69J9R4LDRg=s1600
+image_alt	Rio Frances guiding a young child through speech exercises
+float_icon	message-circle
+float_value	5 yrs
+float_label	of speech therapy
+stat1_value	100+
+stat1_label	clients helped
+stat2_value	5.0
+stat2_label	parent rating
+stat3_value	1:1
+stat3_label	personalized sessions
+badge_icon	badge-check
+
+#about
+key	value
+eyebrow	Meet Rio Frances
+heading	A licensed SLP focused on careful assessment and individualized care
+image	https://lh3.googleusercontent.com/rd-d/ALs6j_E606oPVXd0JXPszJ8loUzZxA6oazwf6Pmmkw2fe364dgJRiIUL9pGaSk-Vs7SlXUou091FB_bErft-GobQqjJKj5y0pH-Hti4XJYfrYGncZZxDap7j8ITIhLqioCxLevDvUtxRxQGjN97sTjF_jtMY6140Csd04gMrVDP6_wU_-yGZn6zOLEdU6sA9EsirFVT8yqX8njTUIOAu9yfwl731B98_UKqrKBvUgpqAQU_DH7D--fuMO7MoKHHW--8L4dvpvJkLMZNUVpfRA3vbM05vUyyUojXp4woDYmNrYgvx8M1Sm-puQcPekAWU1sBfV0eQheqSDVOQeYlyfryA10WKhCxXAdUWYzF6LTYsqf7Q3F_6ysg0e-hyq8gbqDzJaqwh54WLMyTa90NDDZ4Rdp75Ww3qsV2GuKcS9W8yKIiMACEOPK_M0bGvy1eAzvF8BW3r22GXQom-SD880XzF4_X3ZmETzLvu0keN3n9CWLvCrONfwNmlhYWsQgvnv-_cfKXJ6yEcvwe29E3GYA3bq0bN6DThQDBjRoTwR0FYMI9JOXTI_17BaUySqXNdij7Ce-Wm7yZgq587BVcQXXM0usXavC33ls_IVKtiTDfJBRhDfqo-uyj2SID-LGfE8wcCj97IOtV34LHfzH8giPy2Ne8ElBOU5d9wWbk7gxYEhuA2hU3iqZ0acQfm4KGksa9yzp6C6SQixA4z0WkiDuq48QImnJkXQWTGPjS1bJC-_q-LByUcjnmFnkxBMIA9oguTctCVNAViSMAzAMHURE_j_LolSnLUQh1OCf0H2xPgia3_MpnAxevUvZcCz4h99RJRsWuEB2XwgDc1JYNaPrIY1FxE9j9NGUqNv0MFo7VV-OcX1mez_Xc-YidyFCG34PV7ODoMS329spznf50fZ6NatEmgIJ3qVMoAm7ENg5t2ON6a1IduDfLuYQ3iWZ9_cFgyer67gbIKpTqRUf9duXMxL0fG26URarp2fqHqTJBSPMaYqqkjbt-4Z95P5xriN4SH-PZkA-RcB5YxnE6tDYZr1SNHsUP0zQmfo2rM1eUK7xHqS3IAHBSljfvfHXv5zx28MQVIWvjMX9fnhPGiT2Py_Q=s1600
+image_alt	Portrait of Rio Frances Janoras, licensed speech-language pathologist
+intro	I help children and adults find their voice — through careful evaluation, an honest diagnosis, and a personalized plan we work through together, one goal at a time.
+story	<p>I'm a licensed speech-language pathologist with five years of experience. Most of my caseload is children ages 3 to 12, many of whom have special needs and are already working with a team of therapists. I've also supported adults relearning to speak after a stroke.</p><p>I treat every case with a structured, evidence-based approach: we begin with a thorough evaluation, I provide an honest diagnosis in clear language, and together we set measurable goals with a personalized plan to reach them. What families tell me they value most is patience and dedication — I stay the course with each client, celebrate the small wins, and keep parents and care teams in the loop at every step.</p>
+points	Licensed Speech-Language Pathologist|5 years of clinical experience|Children ages 3–12 and adult stroke recovery|Experienced with special needs & multi-therapist teams|An individualized, evidence-based plan for every client
+signature	— Rio Frances
+
+#services
+name	slug	target_audience	description	duration	frequency	deliverables	price	pricing_model	icon	cta_text	order
+Evaluation & Treatment Plan	evaluation-treatment-plan	New clients, ages 3 to adult	A thorough assessment of speech, language, and communication — followed by an honest diagnosis and a clear, personalized treatment plan with goals and milestones.	60–90 mins	One-time start	Standardized assessment|Honest diagnosis|Written goal plan|Parent or caregiver consult			clipboard-list	See rates	1
+Pediatric Speech Therapy	pediatric-speech-therapy	Children ages 3–12	Play-based, goal-driven sessions for articulation, language, fluency, and social communication — adapted for children with special needs and coordinated with their other therapists.	45 mins	1–2x weekly	1:1 therapy sessions|Play-based activities|Home practice plan|Progress updates for parents			message-circle	See rates	2
+Adult Stroke Recovery	adult-stroke-recovery	Adults rebuilding speech after a stroke	Compassionate, structured therapy to help adults regain speech, language, and swallowing skills after a stroke — at a pace that respects each person's recovery.	45–60 mins	1–2x weekly	Personalized recovery goals|Speech & language exercises|Caregiver coaching|Progress tracking			heart-handshake	See rates	3
+
+#testimonials
+client_name	role	company	industry	testimonial	result_metric	result_value	photo	rating
+Grace Mendoza	Mom of Elijah (6)	Alabang	Pediatric Speech Therapy	Elijah has autism and sees several therapists, but Rio is the one who finally got him talking in sentences. Her patience is something else — she never gives up on him.	Milestone	Talking in sentences	https://placehold.co/96x96/2A9D8F/ffffff?text=GM	5
+Daniel Cruz	Son of stroke patient	Parañaque	Adult Stroke Recovery	After my dad's stroke we'd lost hope he'd speak clearly again. Rio's structured approach and steady encouragement brought his words back, little by little.	Recovery	Speaking clearly again	https://placehold.co/96x96/2A9D8F/ffffff?text=DC	5
+Aileen Reyes	Mom of Sofia (4)	Cavite	Evaluation & Treatment Plan	The evaluation was so thorough and Rio explained everything in plain words. For the first time we actually understood Sofia's needs and had a real plan to follow.	Clarity	A plan we understand	https://placehold.co/96x96/2A9D8F/ffffff?text=AR	5
+
+#pricing
+tier_name	slug	price	currency	billing	duration	target_audience	features	excluded	is_popular	cta_text	order
+Initial Evaluation	initial-evaluation	3500	PHP	one-time	60–90 min assessment	New clients	Full speech & language assessment|Written diagnosis|Personalized treatment plan|Parent consultation	Ongoing therapy|Home program	false	Book evaluation	1
+Therapy Session	therapy-session	1800	PHP	per session	45 min session	Ongoing clients	1:1 therapy session|Play-based or recovery activities|Home practice plan|Progress notes	Initial evaluation	true	Book a session	2
+Therapy Package	therapy-package	16000	PHP	10 sessions	Use within 3 months	Committed to steady progress	10 therapy sessions|Priority scheduling|Coordination with other therapists|Monthly progress review|Home program	Initial evaluation	false	Get the package	3
+
+#faq
+question	answer	category	order
+Who do you work with?	<p>Most of my clients are children ages 3 to 12 — including many with special needs — but I also support adults recovering speech after a stroke. If you're unsure whether I'm the right fit, an evaluation is the best place to start.</p>	general	1
+What happens during an evaluation?	<p>We begin with a thorough assessment of speech, language, and communication. I then give you an honest diagnosis in plain language and map out a personalized treatment plan — clear goals, milestones, and the steps to get there.</p>	process	2
+My child already sees other therapists — can you coordinate?	<p>Yes, and I do it often. Many of my clients work with a full team — OTs, developmental pediatricians, SPED teachers. I'm glad to align goals and share progress so everyone is pulling in the same direction.</p>	fit	3
+How soon will we see progress?	<p>Every client is different, so I won't promise a timeline I can't keep. What I will promise is patience, dedication, and an honest read on progress at every step — with goals we adjust as your child or loved one grows.</p>	expectations	4
+Which areas do you serve?	<p>I work with families across Parañaque, Alabang, and Cavite. Reach out and I'll walk you through the session options and schedule that work best for your family.</p>	logistics	5
+Do you provide therapy for adults after a stroke?	<p>Yes. I support adults rebuilding speech, language, and swallowing after a stroke, with a structured plan and a pace that respects each person's recovery — plus coaching for the family and caregivers.</p>	fit	6
+
+#blog
+title	slug	meta_description	content	publish_date	category	tags	reading_time	image	image_alt	author	featured
+When Should I Worry About My Child's Speech?	speech-milestones	Wondering if your child's speech is on track? Here are gentle guidelines on milestones and when to seek an evaluation.	<p>Every child develops at their own pace, but a few signs are worth paying attention to.</p><h2>Rough Milestones</h2><p>By age two, many children use simple two-word phrases; by three, strangers can usually understand much of what they say. These are guides, not deadlines.</p><h2>When to Seek Help</h2><p>If your child seems frustrated trying to communicate, is losing words they once had, or is far behind peers, an evaluation can bring answers and a plan — early support makes a real difference.</p><blockquote>Seeking an evaluation isn't overreacting. It's giving your child the best possible start.</blockquote><h2>What Comes Next</h2><p>An evaluation isn't a label — it's a starting point and a clear plan you can actually follow.</p>	2026-05-18	milestones	speech-development,milestones,early-intervention	4	https://placehold.co/700x450/2A9D8F/ffffff?text=Speech+Milestones	Young child practicing sounds with picture cards	Rio Frances Janoras	true
+How Families Can Support Speech Therapy at Home	support-at-home	Therapy works best when it continues at home. Here are simple, low-pressure ways families can help.	<p>The hour in the therapy room matters — but the real progress happens in everyday moments at home.</p><h2>Talk Through the Day</h2><p>Narrate what you're doing, name objects, and give your child time to respond. Slow, rich conversation is powerful practice.</p><h2>Keep It Playful</h2><p>Turn practice into a game. Children learn best when they're having fun and not under pressure to perform.</p><h2>Follow the Plan</h2><p>Short, consistent home practice beats long, occasional bursts. I'll always send a simple plan so you know exactly what to do.</p>	2026-04-30	parents	home-practice,parenting,tips	5	https://placehold.co/700x450/264653/ffffff?text=Support+at+Home	Parent and child reading a picture book together	Rio Frances Janoras	false
+Regaining Speech After a Stroke: What to Expect	speech-after-stroke	A stroke can affect speech and language, but recovery is possible. Here's what therapy looks like and how families can help.	<p>After a stroke, losing the ability to speak clearly can feel frightening — for the patient and the whole family. The good news: the brain can keep learning.</p><h2>Common Challenges</h2><p>A stroke can affect finding words, forming sentences, or even swallowing. Therapy targets each of these with structured, repeatable exercises.</p><h2>A Structured Plan</h2><p>We set realistic goals and build from there, celebrating each small win. Progress is rarely a straight line, and patience matters as much as practice.</p><h2>The Family's Role</h2><p>Caregivers are part of the team. I coach families on how to encourage communication without pressure, so progress continues every day.</p>	2026-04-08	adults	stroke,adult-therapy,recovery	6	https://placehold.co/700x450/E76F51/ffffff?text=After+a+Stroke	Therapist supporting an adult during a speech exercise	Rio Frances Janoras	false
+
+#cta_final
+key	value
+heading	Ready to start with a clear plan?
+subheadline	Book an evaluation and we'll map out an honest, personalized treatment plan — serving families in Parañaque, Alabang, and Cavite.
+cta_text	Book a consultation
+
+#footer
+key	value
+about_text	Licensed speech-language pathology for children ages 3–12 and adults recovering from stroke across Parañaque, Alabang, and Cavite — thorough evaluation, an honest diagnosis, and an individualized treatment plan delivered with patience.
+cta_text	A clear plan for your loved one starts with one conversation.
+copyright	All rights reserved.
